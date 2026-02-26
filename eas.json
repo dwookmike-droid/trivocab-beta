@@ -1,0 +1,21 @@
+{
+  "cli": {
+    "version": ">= 7.0.0",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "preview": {
+      "distribution": "internal",
+      "env": {
+        "EXPO_NO_DOCTOR": "1",
+        "NODE_ENV": "production"
+      }
+    },
+    "production": {
+      "env": {
+        "EXPO_NO_DOCTOR": "1",
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}
